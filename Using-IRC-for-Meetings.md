@@ -17,7 +17,7 @@ This allows the information to be automatically added to the minutes.
 ```
 Meeting: Publishing Community Group Telecon
 Date: 21 Oct 2020
-Chair: Mateus Teixeira
+Chair: Mateus Teixeira, Zheng Xu
 ```
 
 #### 3. Find a scribe
