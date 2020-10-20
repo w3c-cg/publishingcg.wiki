@@ -10,7 +10,14 @@ In the #publishingcg channel, type:
 /invite RRSAgent #publishingcg
 
 ```
-#### 2. Tell rrsagent about the meeting
+
+#### 2. Tell Zakmin to start the meeting
+
+```
+zakim, start meeting
+```
+
+#### 2.a Tell rrsagent about the meeting (Might modify this if zakmin will ask to input information)
 
 This allows the information to be automatically added to the minutes.
 
