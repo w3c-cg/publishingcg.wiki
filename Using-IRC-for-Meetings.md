@@ -4,7 +4,7 @@
 
 zakim manages the queue, among other things, and rrsagent allows the creation of minutes. 
 
-In the #pbg channel, type:
+In the #publishingcg channel, type:
 ```
 /invite Zakim #publishingcg
 /invite RRSAgent #publishingcg
