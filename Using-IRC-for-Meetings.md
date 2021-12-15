@@ -56,25 +56,14 @@ To acknowledge the speaker, type `ack [ircname]` to remove them from the queue.
 
 ## After the meeting
 
-#### 6. Draft minutes
+#### 6. Draft minutes and end the meeting
 
-At the end of the meeting, someone needs to tell rrsagent to draft minutes:
-
-```
-rrsagent, draft minutes
-rrsagent, make logs public
-```
-
-Sometimes those commands need to be repeated before the minutes are available. 
-
-#### 7. End the meeting
-
-rrsagent and zakim will eventually leave the channel on their own, but you can dismiss them:
+At the end of the meeting, someone needs to tell zakim to draft minutes:
 
 ```
-zakim, bye
-rrsagent, bye
+zakim, end meeting
 ```
+
 
 ## For more information
 
