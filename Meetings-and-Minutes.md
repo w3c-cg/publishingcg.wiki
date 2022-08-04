@@ -2,7 +2,7 @@
 
 > Minutes: [https://www.w3.org/2019/07/09-publishingcg-minutes.html](https://www.w3.org/2019/07/09-publishingcg-minutes.html)
 
-> Agenda: [Here](agenda/aug-10-2022)
+> Agenda: [Here](agenda/2022/aug-10)
 
 * Introduction: chairs and participants
 * Tools for work and communication
