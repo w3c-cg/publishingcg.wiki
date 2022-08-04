@@ -1,6 +1,7 @@
 # 2019-07-09 14:00 UTC - Inaugural Call
 
 > Minutes: [https://www.w3.org/2019/07/09-publishingcg-minutes.html](https://www.w3.org/2019/07/09-publishingcg-minutes.html)
+> Agenda: [Here](/agenda/aug-10-2022)
 
 * Introduction: chairs and participants
 * Tools for work and communication
