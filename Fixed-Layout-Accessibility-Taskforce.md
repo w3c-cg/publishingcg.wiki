@@ -1,0 +1,1 @@
+# Content Types that commonly use Fixed Layout formatting
