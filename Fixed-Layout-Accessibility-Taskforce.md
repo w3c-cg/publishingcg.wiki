@@ -6,8 +6,8 @@ We initially tabulated this information in this [table](https://docs.google.com/
 
 | Content Type | Component Types | Proposed Solution(s) |
 | --- | --- | --- |
-| Instructive (i.e. DIY, cookbooks, technical manuals, textbooks) | Images, Image Descriptions (alt and extended), Headings, Text, Data Tables, Visualizations, Lists, Videos, Audio, MathML, Interactivity | |
-| Decorative/Entertainment (i.e. Art books, photography, magazines) | Images, Image Descriptions (alt and extended), Headings, Text, Lists | |
-| Children/K-12 Education (i.e. picture books, intermediate chapter books) | Images, Image Descriptions (alt and extended), Headings, Text, Video, Audio, SMIL (Read Along), Interactivity | |
-| Illustrative Works (i.e. Poetry, Illustrated non-fiction) | Images, Image Descriptions (alt and extended), Headings, Text | |
-| Comics (including Manga, BD, Webtoons) | Images, Image Descriptions (alt and extended) | |
+| Instructive (i.e. DIY, cookbooks, technical manuals, textbooks) | Images, Image Descriptions (alt and extended), Headings, Text, Data Tables, Visualizations, Lists, Videos, Audio, MathML, Interactivity | HTML and/or SVG Techniques, multiple renditions, visual-textual, mixed FXL and reflow  |
+| Decorative/Entertainment (i.e. Art books, photography, magazines) | Images, Image Descriptions (alt and extended), Headings, Text, Lists | HTML and/or SVG Techniques |
+| Children/K-12 Education (i.e. picture books, intermediate chapter books) | Images, Image Descriptions (alt and extended), Headings, Text, Video, Audio, SMIL (Read Along), Interactivity | HTML and/or SVG Techniques, Hybrid EPUBs, visual-textual, multiple renditions, mixed FXL and reflow, |
+| Illustrative Works (i.e. Poetry, Illustrated non-fiction) | Images, Image Descriptions (alt and extended), Headings, Text | HTML and/or SVG Techniques, visual-textual, mixed FXL and reflow |
+| Comics (including Manga, BD, Webtoons) | Images, Image Descriptions (alt and extended) | HTML and/or SVG Techniques,  |
