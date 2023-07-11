@@ -9,4 +9,5 @@ We initially tabulated this information in this [table](https://docs.google.com/
 | Instructive (i.e. DIY, cookbooks, technical manuals, textbooks) | Images, Image Descriptions (alt and extended), Headings, Text, Data Tables, Visualizations, Lists, Videos, Audio, MathML, Interactivity | |
 | Decorative/Entertainment (i.e. Art books, photography, magazines) | Images, Image Descriptions (alt and extended), Headings, Text, Lists | |
 | Children/K-12 Education (i.e. picture books, intermediate chapter books) | Images, Image Descriptions (alt and extended), Headings, Text, Video, Audio, SMIL (Read Along), Interactivity | |
-| Illustrative Works (i.e. Comics, Manda, BD, Webtoons, Poetry, Illustrated non-fiction) | Images, Image Descriptions (alt and extended), Headings, Text | |
+| Illustrative Works (i.e. Poetry, Illustrated non-fiction) | Images, Image Descriptions (alt and extended), Headings, Text | |
+| Comics (including Manga, BD, Webtoons) | Images, Image Descriptions (alt and extended) | |
